@@ -1,0 +1,7 @@
+{
+  "name": "egm-bootstrap-grok",
+  "version": "0.1.0",
+  "description": "Bootstrap Elephant-Goldfish Model directory contracts (Peanuts and Hay) and optional drift reports on Grok Build.",
+  "license": "Apache-2.0",
+  "keywords": ["egm", "documentation", "readme", "peanuts", "hay", "drift"]
+}

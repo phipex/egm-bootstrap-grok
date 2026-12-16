@@ -1,0 +1,15 @@
+.DS_Store
+Thumbs.db
+*.swp
+*~
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+id_rsa
+id_ed25519

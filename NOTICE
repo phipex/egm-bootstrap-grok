@@ -1,0 +1,23 @@
+egm-bootstrap-grok
+Copyright 2026 the egm-bootstrap-grok contributors
+
+This product includes material derived from the Elephant-Goldfish Model
+plugin (https://github.com/google/elephant-goldfish-model), which is
+licensed under the Apache License, Version 2.0. The method is described
+by Dave Rensin in "Elephants, Goldfish, and the New Golden Age of Software
+Engineering" (2026).
+
+This distribution is an independent port. It is not a Google project and
+is not affiliated with the upstream maintainers.
+
+Changes in this distribution:
+
+- Packaged as a Grok Build plugin (skills/ and agents/ discovered from
+  .cursor-plugin/plugin.json).
+- Subagent orchestration for Grok Build: the skill runs as the top-level
+  agent, generalPurpose workers write disjoint contracts, and read-only
+  scouts return JSON. A worker that cannot spawn a scout stops that
+  subtree instead of reading the code in the worker context.
+- Worker and scout prompts live in skill references, one level below
+  SKILL.md.
+- egm-drift-report is included and offered at the end of egm-bootstrap.
